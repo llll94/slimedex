@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-14T03:37:34.226Z",
+ "gerado": "2026-12-05T07:52:16.230Z",
  "pessoas": 7,
  "combos": [
   {
@@ -93,6 +93,16 @@
    "n": 1
   },
   {
+   "id": "c:SL_Dandelion_GrassWind+SL_Wisp_LightElectric>SL_ElecChicken_WindElectric",
+   "r": "SL_ElecChicken_WindElectric",
+   "a": "SL_Dandelion_GrassWind",
+   "b": "SL_Wisp_LightElectric",
+   "m": "Pena de Fluffy (Fluffy's Feather)",
+   "l": "<=21",
+   "ch": 33,
+   "n": 1
+  },
+  {
    "id": "c:SL_ElecChicken_WindFire+SL_Wisp_Light>SL_Bushtit_WindLight",
    "r": "SL_Bushtit_WindLight",
    "a": "SL_ElecChicken_WindFire",
@@ -100,6 +110,16 @@
    "m": "",
    "l": "22",
    "ch": 100,
+   "n": 1
+  },
+  {
+   "id": "c:SL_LightningBug_GroundElectric+SL_Sword_SteelDark>SL_Mole_GroundSteel",
+   "r": "SL_Mole_GroundSteel",
+   "a": "SL_LightningBug_GroundElectric",
+   "b": "SL_Sword_SteelDark",
+   "m": "",
+   "l": "22",
+   "ch": null,
    "n": 1
   },
   {
@@ -113,6 +133,16 @@
    "n": 1
   },
   {
+   "id": "c:SL_Mole_GroundSteel+SL_SlimeSM_Water>SL_Bass_WaterGround",
+   "r": "SL_Bass_WaterGround",
+   "a": "SL_Mole_GroundSteel",
+   "b": "SL_SlimeSM_Water",
+   "m": "Escama de Lizard (Lizard's Scale)",
+   "l": "",
+   "ch": null,
+   "n": 1
+  },
+  {
    "id": "c:SL_Rat_PoisonDark+SL_Honet_WindElectric>SL_Bat_WindDark",
    "r": "SL_Bat_WindDark",
    "a": "SL_Rat_PoisonDark",
@@ -120,6 +150,16 @@
    "m": "Asa Demoníaca (Devil Wing)",
    "l": "22",
    "ch": null,
+   "n": 1
+  },
+  {
+   "id": "c:SL_Rat_PoisonGround+SL_Eel_WaterPower>SL_Bass_WaterGround",
+   "r": "SL_Bass_WaterGround",
+   "a": "SL_Rat_PoisonGround",
+   "b": "SL_Eel_WaterPower",
+   "m": "Escama de Lizard (Lizard's Scale)",
+   "l": "25>",
+   "ch": 8.3,
    "n": 1
   },
   {
@@ -193,17 +233,6 @@
    "n": 1
   },
   {
-   "id": "c:SL_Eel_WaterPower+SL_Bass_Water>?",
-   "r": null,
-   "a": "SL_Eel_WaterPower",
-   "b": "SL_Bass_Water",
-   "m": "",
-   "l": "",
-   "ch": null,
-   "n": 1,
-   "ts": 1
-  },
-  {
    "id": "c:SL_Eel_WaterPower+SL_Mandrake_Grass>?",
    "r": null,
    "a": "SL_Eel_WaterPower",
@@ -219,6 +248,17 @@
    "r": null,
    "a": "SL_Eel_WaterPower",
    "b": "SL_Tricky_Power",
+   "m": "",
+   "l": "",
+   "ch": null,
+   "n": 1,
+   "ts": 1
+  },
+  {
+   "id": "c:SL_Mercury_SteelPower+SL_LightningBug_GroundElectric>?",
+   "r": null,
+   "a": "SL_Mercury_SteelPower",
+   "b": "SL_LightningBug_GroundElectric",
    "m": "",
    "l": "",
    "ch": null,
@@ -336,6 +376,28 @@
    "nc": 1
   },
   {
+   "id": "c:SL_LightningBug_GroundElectric+SL_Mole_GroundSteel>x",
+   "r": null,
+   "a": "SL_LightningBug_GroundElectric",
+   "b": "SL_Mole_GroundSteel",
+   "m": "",
+   "l": "",
+   "ch": null,
+   "n": 1,
+   "nc": 1
+  },
+  {
+   "id": "c:SL_SeedOcto_GrassIce+SL_Bat_WindDark>x",
+   "r": null,
+   "a": "SL_SeedOcto_GrassIce",
+   "b": "SL_Bat_WindDark",
+   "m": "",
+   "l": "",
+   "ch": null,
+   "n": 1,
+   "nc": 1
+  },
+  {
    "id": "c:SL_Tricky_Power+SL_Eel_WaterPower>x",
    "r": null,
    "a": "SL_Tricky_Power",
@@ -425,6 +487,10 @@
   },
   "SL_Dandelion_GrassWind|SL_Honet_WindElectric|SL_ElecChicken_WindElectric|Fried's Feather\nFluffy's Feather": {
    "ch": 92,
+   "n": 1
+  },
+  "SL_Dandelion_GrassWind|SL_Wisp_Light||": {
+   "ch": 38.2,
    "n": 1
   },
   "SL_ElecChicken_WindElectric|SL_Wisp_LightElectric||": {
@@ -520,6 +586,14 @@
   "SL_SlimeM_Water": 7
  },
  "loc": {
+  "Areal das Estrelas": [
+   "SL_Bass_Water",
+   "SL_Eel_WaterPower"
+  ],
+  "Cais dos Respingos": [
+   "SL_Bass_Water",
+   "SL_Eel_WaterPower"
+  ],
   "Caminho dos Fundos de Noecheon 1": [
    "-SL_Bushtit_WindLight",
    "SL_Honet_WindElectric",
@@ -534,6 +608,10 @@
   ],
   "Caverna 9": [
    "SL_SlimeSM_Water"
+  ],
+  "Colina da Espuma": [
+   "SL_Bass_Water",
+   "SL_Eel_WaterPower"
   ],
   "Entrada Norte de Noecheon": [
    "SL_ElecChicken_WindElectric",
@@ -557,8 +635,16 @@
   "Monte Noecheon 3": [
    "-SL_Honet_Wind"
   ],
+  "Monte Noecheon 6": [
+   "SL_Bass_Water",
+   "SL_Eel_WaterElectric"
+  ],
   "Monte Noecheon 7": [
    "SL_Honet_WindElectric"
+  ],
+  "Praia da Ponta": [
+   "SL_Bass_Water",
+   "SL_Eel_WaterPower"
   ],
   "Sopé do Penhasco Negro": [
    "SL_Nepenthes_GrassDark"
@@ -577,13 +663,17 @@
   ]
  },
  "per": {
-  "SL_Nepenthes_GrassDark": "noite"
+  "SL_Nepenthes_GrassDark": "noite",
+  "SL_Tricky_Ice": "ambos"
  },
  "conf": [
   "SL_Lizard_Ground|SL_Bass_WaterPoison|SL_Rat_PoisonGround|Tweety's Hide"
  ],
  "apagadas": [
-  "SL_HermitCrab_WaterSteel|SL_Sword_SteelDark|SL_Eel_WaterPower|Duto de Escape"
+  "SL_HermitCrab_WaterSteel|SL_Sword_SteelDark|SL_Eel_WaterPower|Duto de Escape",
+  "SL_LightningBug_GroundElectric|SL_Mole_GroundSteel||",
+  "SL_Mandrake_Grass|SL_HotChili_GrassFire|SL_Mandrake_GrassFire|Folha",
+  "SL_Mandrake_Grass|SL_Nepenthes_GrassPoison|SL_Mandrake_GrassPoison|Espinho"
  ],
  "sk": {
   "SL_Bass_WaterGround": {
